@@ -1,5 +1,7 @@
 .git
-__pycache__/
+.venv
+__pycache__
 *.pyc
+tests
 README.md
 LICENSE
