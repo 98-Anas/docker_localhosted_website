@@ -45,4 +45,6 @@ def static_about():
 
 if __name__ == '__main__':
     port = int(os.environ.get('PORT', 5000))
-    app.run(debug=True, host='0.0.0.0', port=port)
+    # The debugger allows running code from the browser, so keep it off
+    # unless FLASK_DEBUG=1 is set for local development.
+    app.run(debug=os.environ.get('FLASK_DEBUG') == '1', host='0.0.0.0', port=port)
